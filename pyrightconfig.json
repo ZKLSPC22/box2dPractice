@@ -1,0 +1,10 @@
+{
+  // Make the compiled extension discoverable to the editor's type checker
+  "extraPaths": [
+    "./step_cpp/build"
+  ],
+  // Optional: if the warning persists, you can downgrade it via diagnostics
+  // "reportMissingImports": "none"
+}
+
+

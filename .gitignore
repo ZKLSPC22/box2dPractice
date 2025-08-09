@@ -1,0 +1,15 @@
+# CMake/build
+step_cpp/build/
+CMakeFiles/
+CMakeCache.txt
+Makefile
+cmake_install.cmake
+compile_commands.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Binaries
+*.so
